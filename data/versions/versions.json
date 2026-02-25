@@ -1,0 +1,62 @@
+[
+  {
+    "id": "20260225_171726_804",
+    "file_path": "data/chapters/1.txt",
+    "file_name": "1.txt",
+    "hash": "09694f7e78a0e5e86c145fda04b5d43f",
+    "timestamp": "2026-02-25T17:17:26.804993",
+    "size": 51,
+    "metadata": {
+      "note": "自动保存",
+      "chapter_title": "123123"
+    }
+  },
+  {
+    "id": "20260225_171756_838",
+    "file_path": "data/chapters/2.txt",
+    "file_name": "2.txt",
+    "hash": "aee4bf431398e861012e9d62161c7b1b",
+    "timestamp": "2026-02-25T17:17:56.838646",
+    "size": 85,
+    "metadata": {
+      "note": "自动保存",
+      "chapter_title": "2222222"
+    }
+  },
+  {
+    "id": "20260225_174727_449",
+    "file_path": "data/chapters/5.txt",
+    "file_name": "5.txt",
+    "hash": "e277dd1e05688a22e377e25a3dae5de1",
+    "timestamp": "2026-02-25T17:47:27.449351",
+    "size": 15,
+    "metadata": {
+      "note": "自动保存",
+      "chapter_title": "33333333"
+    }
+  },
+  {
+    "id": "20260225_174735_573",
+    "file_path": "data/chapters/6.txt",
+    "file_name": "6.txt",
+    "hash": "9c2c61f27b088b654e7c3194fabe6ab4",
+    "timestamp": "2026-02-25T17:47:35.573585",
+    "size": 18,
+    "metadata": {
+      "note": "自动保存",
+      "chapter_title": "4353245435"
+    }
+  },
+  {
+    "id": "20260225_174808_791",
+    "file_path": "data/chapters/4.txt",
+    "file_name": "4.txt",
+    "hash": "d7b9a6dee6400be380e0cf79c93db09b",
+    "timestamp": "2026-02-25T17:48:08.791443",
+    "size": 139,
+    "metadata": {
+      "note": "自动保存",
+      "chapter_title": "232323"
+    }
+  }
+]
